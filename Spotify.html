@@ -1,0 +1,1137 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>	
+			Spotify
+		</title>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+		<style>
+			body{
+				background-color:black;
+				overflow-x:hidden;
+			}
+			nav{
+				height:65px;
+				width:100%;
+				background-color:black;
+			}
+			.div{
+				height:40px;
+				width:3%;
+				background-color:black;
+				font-size:30px;
+				margin-left:2%;
+				margin-top:0.7%;
+				color:#FFFFFF;
+				float:left;
+				font-size:40px;
+			}
+			.div1{
+				height:50px;
+				width:3.3%;
+				background-color:#212121;
+				font-size:30px;
+				margin-left:2%;
+				margin-top:0.5%;
+				color:#FFFFFF;
+				border-radius:100px;
+				float:left;
+			}
+			.div1:hover{
+				background-color:#282828;
+				padding:0.04%;
+				box-shadow:1px 1px 20px #0AFFFF;
+			}
+			.logo{
+				display:inline-block;
+				margin-left:18%;
+				margin-top:14%;
+			}
+			.search{
+				height:50px;
+				width:32%;
+				background-color:#212121;
+				float:left;
+				margin-top:0.5%;
+				margin-left:0.5%;
+				border-radius:50px;	
+				font-size:28px;
+				color:#B8B8B8;
+				border:1px solid black;
+			}
+			.search:hover{
+				background-color:#2A2A2A;
+				border:1px solid #3B3B3B;
+				box-shadow:0.5px 0.5px 6px #0AFFFF;
+			}
+			.logo1{
+				margin-left:2%;
+				margin-top:2%;
+				display:inline-block;
+			}
+			.margin{
+				margin-left:77%;
+				letter-spacing:10px;
+			}
+			.div3{
+				height:30px;
+				width:29%;
+				background-color:black;
+				float:left;
+				margin-top:1%;
+				margin-left:20%;
+			}
+			.span{
+				display:inline-block;
+				margin-top:1.5%;
+				font-weight:bold;
+				font-size:17px;
+				margin-left:1%;
+				color:#BBBBBB;
+			}
+			.span:hover{
+				color:black;
+				font-size:18px;
+				text-shadow:1px 1px 0 #ADD8E6,1.5px 1.5px 0 red;
+			}
+			.span1{
+				display:inline-block;
+				margin-left:7%;
+				margin-top:1.5%;
+				word-spacing:1px;
+				color:#BBBBBB;
+			}
+			.span1:hover{
+				color:#FEFEFE;
+				font-size:17px;
+				text-shadow:1px 1px 0 #ADD8E6,1.5px 1.5px 0 red;
+			}
+			.margin1{
+				margin-left:4%;
+			}
+			.div4{
+				height:18px;
+				width:5%;
+				background-color:white;
+				float:left;
+				margin-left:0.4%;
+				margin-top:0.6%;
+				padding:0.9%;
+				border-radius:50px;
+			}
+			.div4:hover{
+				padding:1%;
+				box-shadow:1px 1px 20px #0AFFFF;
+			}
+			.color{
+				color:black;
+			}
+			.log{
+				margin-left:18%;
+				font-size:17px;
+				font-weight:bold;
+			}
+			.aside{
+				height:650px;
+				width:26%;
+				background-color:#121212;
+				float:left;
+				margin-top:0.5%;
+				margin-left:0.5%;
+				border-radius:7px;
+			}
+			.span2{
+				display:inline-block;
+				margin-left:4%;
+				margin-top:4%;
+				font-size:19px;
+				font-weight:bold;
+				color:#FFFFFF;
+			}
+			.logo2{
+				display:inline-block;	
+				margin-top:5%;
+				margin-left:55%;
+				font-size:28px;
+				color:#9B9B9B;
+				background-color:#121212;
+				border-radius:20px;
+			}
+			.logo2:hover{
+				background-color:#1F1F1F;
+				color:#E8E8E8;
+				box-shadow:1px 1px 10px #7FFFD4;
+			}
+			.section{
+				height:140px;
+				width:96%;
+				background-color:#1F1F1F;
+				margin-top:15%;
+				margin-left:2%;
+				border-radius:9px;
+			}
+			.text{
+				display:inline-block;
+				color:#FFFFFF;
+				font-weight:bold;
+				font-size:19px;
+				margin-left:5%;
+				margin-top:5%;
+			}
+			.text1{
+				display:inline-block;
+				color:#FFFFFF;
+				font-weight:bold;
+				font-size:16px;
+				margin-left:5%;
+				margin-top:3%;
+			}
+			.playlist{
+				height:35px;
+				width:36%;
+				background-color:white;
+				margin-left:5%;
+				margin-top:5%;
+				border-radius:50px;
+			}
+			.playlist:hover{
+				padding:0.2%;
+				box-shadow:1px 1px 15px #7FFFD4;
+			}
+			.textin{
+				font-size:16px;
+				font-weight:bold;
+				margin-left:12%;
+				margin-top:5%;
+				display:inline-block;
+			}
+			.margin2{
+				margin-top:6%;
+			}
+			.podcast{
+				height:35px;
+				width:40%;
+				background-color:white;
+				margin-left:5%;
+				margin-top:5%;
+				border-radius:50px;
+			}
+			.podcast:hover{
+				padding:0.2%;
+				box-shadow:1px 1px 15px #7FFFD4;
+			}
+			.text2{
+				height:20px;
+				width:70%;
+				background-color:#121212;
+				margin-top:10%;
+				margin-left:6%;
+				color:#B3B3B3;
+				font-size:13px;
+			}
+			.margin3{
+				margin-left:5%;
+			}
+			.margin4{
+				margin-top:5%;
+			}
+			.textc{
+				color:white;
+				display:inline-block;
+				margin-top:5%;
+				margin-left:5%;
+				font-size:15px;
+			}
+			.textc:hover{
+				text-decoration:underline;
+			}
+			.text3{
+				height:35px;
+				width:29%;
+				background-color:#121212;
+				margin-left:5%;
+				margin-top:10%;
+				color:white;
+				border-radius:40px;
+				border:1px solid #727272;
+			}
+			.text3:hover{
+				border:1px solid white;
+				padding:0.3%;
+				box-shadow:1px 1px 15px #7FFFD4;
+			}
+			.eng{
+				font-size:15px;
+			}
+			.font{
+				font-size:20px;
+				margin-top:5%;
+				margin-left:17%;
+				display:inline-block;
+			}
+			.main{
+				height:650px;
+				width:72.5%;
+				background-color:#121212;
+				margin-left:27%;
+				margin-top:0.5%;
+				border-radius:7px;
+				overflow-y:scroll;
+				overflow-x:hidden;
+			}
+			.trending{
+				display:inline-block;
+				color:white;
+				font-size:30px;
+				font-weight:bold;
+				margin:3% 0% 0% 3.5%;
+			}
+			.trending:hover{
+				color:white;
+				text-decoration:underline;
+				text-shadow:1px 1px 1px #EEEEEE;
+			}
+			.all{
+				margin-left:70%;
+				color:#B3B3B3;
+				font-weight:bold;
+			}
+			.all:hover{
+				color:#B3B3B3;
+				text-decoration:underline;
+				text-shadow:0.5px 0.5px 1px #838996;
+			}
+			.song{
+				height:280px;
+				width:100%;
+				background-color:#121212;
+				margin:2% 0% 0% 1%;	
+			}
+			.img{
+				height:270px;
+				width:18%;
+				background-color:#121212;
+				margin-left:1.5%;
+				float:left;
+				border-radius:5px;
+				margin-top:0.5%;
+			}
+			.img:hover{
+				background-color:#1F1F1F; 
+			}
+			.imgi{
+				width:90%;
+				height:170px;
+				border-radius:7px;
+				margin-left:5%;
+				margin-top:3%;
+			}
+			.all1{
+				margin-left:55%;
+				color:#B3B3B3;
+				font-weight:bold;
+			}
+			.all1:hover{
+				color:#B3B3B3;
+				text-decoration:underline;
+				text-shadow:0.5px 0.5px 1px #838996;
+			}
+			.all2{
+				margin-left:70%;
+				color:#B3B3B3;
+				font-weight:bold;
+			}
+			.all2:hover{
+				color:#B3B3B3;
+				text-decoration:underline;
+				text-shadow:0.5px 0.5px 1px #838996;
+			}
+			.all3{
+				margin-left:73%;
+				color:#B3B3B3;
+				font-weight:bold;
+			}
+			.all3:hover{
+				color:#B3B3B3;
+				text-decoration:underline;
+				text-shadow:0.5px 0.5px 1px #838996;
+			}
+			.artists{
+				width:86%;
+				height:170px;
+				border-radius:100px;
+				margin-left:7%;
+				margin-top:3%;
+			}
+			.artists:hover{
+				box-shadow:1px 1px 10px #F5F5F5;
+			}
+			.imgtext{
+				color:white;
+				margin-left:10%;
+				font-size:17px;
+			}
+			.imgtext1{
+				color:#ABABAB;
+				margin-left:10%;
+				margin-top:2%;
+				word-spacing:2px;
+				font-size:15px;
+			}
+			.anker{
+				text-decoration:none;
+			}
+			.text4{
+				color:#B3B3B3;
+			}
+			.footer{
+				height:440px;
+				width:98%;
+				background-color:#121212;
+				margin-top:1%;
+				margin-left:1%;
+			}
+			.hr{
+				width:97%;
+			}
+			.hrcolor{
+				border:1px solid #292929;
+			}
+			.company{
+				height:300px;
+				width:18%;
+				background-color:#121212;
+				margin-left:1%;
+				margin-top:1%;
+				float:left;
+			}
+			.list{
+				list-style-type:none;
+				margin-top:7%;
+				float:left;
+				color:white;
+			}
+			.listcolor{
+				color:#ABABAB;
+				margin-top:9%;
+				font-size:16px;
+			}
+			.listcolor:hover{
+				text-decoration:underline;
+				color:#FFFFFF;
+			}
+			.icon{
+				height:40px;
+				width:15%;
+				background-color:#121212;
+				float:left;
+				font-size:20px;
+				margin-left:7%;
+				margin-top:3%;
+				padding:1%;
+			}
+			.logo3{
+				height:36px;
+				width:23%;
+				background-color:#1F1F1F;
+				color:white;
+				float:left;
+				margin-left:10%;
+				border-radius:50px;
+			}
+			.logo3:hover{
+				background-color:#727272;
+				box-shadow:1px 1px 10px #7FFFD4;
+			}
+			.ins{
+				display:inline-block;
+				margin-left:21%;
+				margin-top:20%;
+			}
+			.div5{
+				height:100px;
+				width:97%;
+				background-color:#121212;
+				margin-top:31.5%;
+				margin-left:1.5%;
+			}
+			.span3{
+				margin-left:1%;
+				margin-top:1%;
+				display:inline-block;
+				color:#ABABAB;
+				font-size:16px;
+			}
+			.bold{
+				font-weight:bold;
+				letter-spacing:1px;
+			}
+		</style>
+	</head>
+	<body>
+		<nav>
+			<div class="div">
+				<a href="#" class="anker div">
+					<i class="ri-spotify-fill"></i>
+				</a>
+			</div>
+			<a href="#">
+				<div class="div1">
+					<i class="ri-home-5-fill logo"></i>
+				</div>
+			</a>
+			<a href="#">
+				<div class="search">
+					<i class="ri-search-line logo1"></i>
+					<span class="margin">
+						|<i class="ri-archive-line"></i>
+					</span>
+				</div>
+			</a>
+			<div class="div3">
+				<span class="span">
+					<a href="#" class="anker text4">
+						Premium
+					</a>   
+				</span>
+				<span class="span">
+					<a href="#" class="anker text4">
+						Support
+					</a>						
+				</span>
+				<span class="span">
+					<a href="#" class="anker text4">
+						Download 
+					</a>
+				</span>
+				<span class="span1">
+					<a href="#" class="anker text4">
+						<i class="ri-download-2-line"></i>
+						Install App
+					</a>
+				</span>
+				<span class="span1 margin1">
+					<a href="#" class="anker text4">
+						Sign up
+					</a>
+				</span>
+			</div>
+			<a href="#" class="anker color">
+				<div class="div4">
+					<span class="log">
+						Log in
+					</span>
+				</div>
+			</a>
+		</nav>
+		
+		<aside class="aside">
+			<span class="span2">
+				Your Library
+			</span>
+			<a href="#">
+				<i class="ri-add-line logo2"></i>
+			</a>
+			<section class="section">
+				<span class="text">
+					Create your first playlist
+				</span>
+				<span class="text1">
+					It's easy, we'll help you 
+				</span>
+				<a href="#" class="color">
+					<div class="playlist">
+						<span class="textin">
+							Create playlist
+						</span>
+					</div>
+				</a>
+			</section>
+			<section class="section margin2">
+				<span class="text">
+					Let's find some podcasts to follow
+				</span>
+				<span class="text1">
+					we'll keep you updated on new episodes
+				</span>
+				<a href="#" class="color">
+					<div class="podcast">
+						<span class="textin">
+							Browse podcasts
+						</span>
+					</div>
+				</a>
+			</section>
+			<div class="text2">
+				<span>
+					<a href="#" class="anker text4">
+						Legal
+					</a>
+				</span>
+				<span class="margin3">
+					<a href="#" class="anker text4">
+						Safety & Privacy Center
+					</a>
+				</span>
+				<span class="margin3">
+					<a href="#" class="anker text4">
+						Privacy Policy
+					</a>
+				</span>
+			</div>
+			<div class="text2 margin4">
+				<span>
+					<a href="#" class="anker text4">
+						Cookies
+					</a>
+				</span>
+				<span class="margin3">
+					<a href="#" class="anker text4">
+						About Ads
+					</a>
+				</span>
+				<span class="margin3">
+					<a href="#" class="anker text4">
+						Accessibility
+					</a>
+				</span>
+			</div>
+			<span class="textc">
+				<a href="#" class="textc anker">
+					Cookies
+				</a>
+			</span>
+			<a href="#" class="anker">
+				<div class="text3">
+					<i class="ri-global-line font"></i>
+					<span class="eng">
+						English
+					</span>
+				</div>
+			</a>
+		</aside>
+		
+		<main class="main">
+			<a href="#" class="anker">
+				<span class="trending">
+					Trending songs
+				</span>
+				<span class="all">
+					Show all
+				</span>
+			</a>
+			<section class="song">
+				<a href="#">
+					<div class="img">
+						<img src="https://i.scdn.co/image/ab67616d00001e02c013c4b8d718e8635faec3c7" class="imgi">
+						<span class="imgtext">
+							Minnalvala 
+						</span>
+						<p class="imgtext1">
+							Jakes Bejoy,Sid Sriram Sithara Krishnakumar
+						</p>
+					</div>
+					<div class="img">
+						<img src="https://i.scdn.co/image/ab67616d00001e02c05d5034282ebb1a0d94a26c" class="imgi">
+						<span class="imgtext">
+							Shaky
+						</span>
+						<p class="imgtext1">
+							Sanju Rathod,G-SPXRX
+						</p>
+					</div>
+					<div class="img">
+						<img src="https://i.scdn.co/image/ab67616d00001e02fb617ce51e77be01738a1970" class="imgi">
+						<span class="imgtext">
+							Muththa Mazai 
+						</span>
+						<p class="imgtext1">
+							A.R. Rehman, Dhee, Siva Ananth
+						</p>
+					</div>
+					<div class="img">
+						<img src="https://i.scdn.co/image/ab67616d00001e02e7a80f2e7ff3ef311f16a442" class="imgi">
+						<span class="imgtext">
+							Laal Pari ("Housefull5") 
+						</span>
+						<p class="imgtext1">
+							Yo Yo Honey Singh,Simar Kaur,Alfaaz
+						</p>
+					</div>
+					<div class="img">
+						<img src="https://i.scdn.co/image/ab67616d00001e021d1cc2e40d533d7bcebf5dae" class="imgi">
+						<span class="imgtext">
+							Moosetape 
+						</span>
+						<p class="imgtext1">
+							Sidhu Moose Wala
+						</p>
+					</div>
+				</a>
+			</section>
+			<section class="song">
+				<a href="#">
+					<div class="img">
+						<img src="https://i.scdn.co/image/ab67616d00001e02aad3f4b601ae8763b3fc4e88" class="imgi">
+						<span class="imgtext">
+							Glory 
+						</span>
+						<p class="imgtext1">
+							Yo Yo Honey Singh 
+						</p>
+					</div>
+					<div class="img">
+						<img src="https://i.scdn.co/image/ab67616d00001e02a5183fa4b99bcec1f506418d" class="imgi">
+						<span class="imgtext">
+							Young G.O.A.T
+						</span>
+						<p class="imgtext1">
+							Cheema Y, Gur Sidhu
+						</p>
+					</div>
+					<div class="img">
+						<img src="https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72cec400e38bd3b24a551068fab" class="imgi">
+						<span class="imgtext">
+							Animal (Entry Medley) 
+						</span>
+						<p class="imgtext1">
+							A.R. Rehman 
+						</p>
+					</div>
+					<div class="img">
+						<img src="https://i.scdn.co/image/ab67706f00000002665f3dd41399b0e59bf827ac" class="imgi">
+						<span class="imgtext">
+							Pushpa-2 (Angaaron) 
+						</span>
+						<p class="imgtext1">
+							Shreya Ghoshal 
+						</p>
+					</div>
+					<div class="img">
+						<img src="https://i.scdn.co/image/ab67616d00001e026d73f67ed72ae8eeb251040f" class="imgi">
+						<span class="imgtext">
+							Zamaana Lage  
+						</span>
+						<p class="imgtext1">
+							Pritam,Arijit Singh,Shashwat...
+						</p>
+					</div>
+				</a>
+			</section>
+			
+			<a href="#" class="anker">
+				<span class="trending">
+					Popular artists
+				</span>
+				<span class="all">
+					Show all
+				</span>
+			</a>
+			<section class="song">
+				<a href="#">
+					<div class="img">
+						<img src="https://i.scdn.co/image/ab67616100005174cb6926f44f620555ba444fca" class="artists">
+						<span class="imgtext">
+							Pritam  
+						</span>
+						<p class="imgtext1">
+							Artist
+						</p>
+					</div>
+					<div class="img">
+						<img src="https://i.scdn.co/image/ab676161000051745ba2d75eb08a2d672f9b69b7" class="artists">
+						<span class="imgtext">
+							Arijit Singh  
+						</span>
+						<p class="imgtext1">
+							Artist
+						</p>
+					</div>
+					<div class="img">
+						<img src="https://i.scdn.co/image/ab67616100005174b19af0ea736c6228d6eb539c" class="artists">
+						<span class="imgtext">
+							A.R. Rehman 
+						</span>
+						<p class="imgtext1">
+							Artist
+						</p>
+					</div>
+					<div class="img">
+						<img src="https://i.scdn.co/image/ab676161000051740f0be2054fe9594026a6b843" class="artists">
+						<span class="imgtext">
+							Anirudh Ravichander  
+						</span>
+						<p class="imgtext1">
+							Artist
+						</p>
+					</div>
+					<div class="img">
+						<img src="https://i.scdn.co/image/ab676161000051743db0499a689aa9b4a47ebba3" class="artists">
+						<span class="imgtext">
+							Shankar-Ehsaan-Loy  
+						</span>
+						<p class="imgtext1">
+							Artist
+						</p>
+					</div>
+				</a>
+			</section>
+			<section class="song">
+				<a href="#">
+					<div class="img">
+						<img src="https://i.scdn.co/image/ab67616100005174bc7e4fffd515b47ff1ebbc1f" class="artists">
+						<span class="imgtext">
+							Yo Yo Honey Singh  
+						</span>
+						<p class="imgtext1">
+							Artist
+						</p>
+					</div>
+					<div class="img">
+						<img src="https://i.scdn.co/image/ab67616100005174c40600e02356cc86f0debe84" class="artists">
+						<span class="imgtext">
+							Atif Aslam  
+						</span>
+						<p class="imgtext1">
+							Artist
+						</p>
+					</div>
+					<div class="img">
+						<img src="https://i.scdn.co/image/ab6761610000517490b6c3d093f9b02aad628eaf" class="artists">
+						<span class="imgtext">
+							Vishal-Shekhar  
+						</span>
+						<p class="imgtext1">
+							Artist
+						</p>
+					</div>
+					<div class="img">
+						<img src="https://i.scdn.co/image/ab676161000051748de0e6e7e55d7773931ab7f4" class="artists">
+						<span class="imgtext">
+							Udit Narayan  
+						</span>
+						<p class="imgtext1">
+							Artist
+						</p>
+					</div>
+					<div class="img">
+						<img src="https://i.scdn.co/image/ab67616100005174bb4064bef3a825344d5eb79e" class="artists">
+						<span class="imgtext">
+							Sachin-Jigar  
+						</span>
+						<p class="imgtext1">
+							Artist
+						</p>
+					</div>
+				</a>
+			</section>
+			
+			<a href="#" class="anker">
+				<span class="trending">
+					Popular albums and singles
+				</span>
+				<span class="all1">
+					Show all
+				</span>
+			</a>
+			<section class="song">
+				<a href="#">
+					<div class="img">
+						<img src="https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/78/48/4e/78484e74-5f55-aace-829b-b3b17540f906/8903431648433_cover.jpg/1200x1200bf-60.jpg" class="imgi">
+						<span class="imgtext">
+							Ultimate Love Songs 
+						</span>
+						<p class="imgtext1">
+							Arijit Singh
+						</p>
+					</div>
+					<div class="img">
+						<img src="https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2e/0b/c0/2e0bc070-112f-a827-6ad8-6bc64f7caaff/840214460180.png/1200x1200bf-60.jpg" class="imgi">
+						<span class="imgtext">
+							Bhediya (Apna Bana Le)
+						</span>
+						<p class="imgtext1">
+							Sachin-Jigar
+						</p>
+					</div>
+					<div class="img">
+						<img src="https://is2-ssl.mzstatic.com/image/thumb/Music112/v4/bd/50/2a/bd502abd-0ef7-3906-bce8-ee29516d5206/196589460875.jpg/1200x1200bf-60.jpg" class="imgi">
+						<span class="imgtext">
+							Sita Ramam (Oh Prema)  
+						</span>
+						<p class="imgtext1">
+							Vishal Chandrashekhar
+						</p>
+					</div>
+					<div class="img">
+						<img src="https://c.saavncdn.com/191/Kesariya-From-Brahmastra-Hindi-2022-20220717092820-500x500.jpg" class="imgi">
+						<span class="imgtext">
+							Brahmastra (Kesariya)
+						</span>
+						<p class="imgtext1">
+							Pritam
+						</p>
+					</div>
+					<div class="img">
+						<img src="https://i.scdn.co/image/ab67616d00001e0252fe6875028c892308ffc2f7" class="imgi">
+						<span class="imgtext">
+							Tum Se Hi
+						</span>
+						<p class="imgtext1">
+							Pritam
+						</p>
+					</div>
+				</a>
+			</section>
+			<section class="song">
+				<a href="#">
+					<div class="img">
+						<img src="http://c.saavncdn.com/368/Fear-Song-From-Devara-Part-1-Telugu-Telugu-2024-20240519131003-500x500.jpg" class="imgi">
+						<span class="imgtext">
+							Devara (Fear-Song)  
+						</span>
+						<p class="imgtext1">
+							Anirudh Ravichander
+						</p>
+					</div>
+					<div class="img">
+						<img src="https://i.scdn.co/image/ab67616d00001e026404721c1943d5069f0805f3" class="imgi">
+						<span class="imgtext">
+							Aashiqui-2   
+						</span>
+						<p class="imgtext1">
+							Mithoon,Ankit Tiwari,Jeet Gannguli 
+						</p>
+					</div>
+					<div class="img">
+						<img src="https://stat5.bollywoodhungama.in/wp-content/uploads/2024/07/Stree-2-2-1.jpg" class="imgi">
+						<span class="imgtext">
+							Stree-2 (Aayi Nai)  
+						</span>
+						<p class="imgtext1">
+							Sachin-Jigar
+						</p>
+					</div>
+					<div class="img">
+						<img src="https://i.pinimg.com/originals/09/19/98/09199823513b72c230206729d4573392.jpg" class="imgi">
+						<span class="imgtext">
+							Hint  
+						</span>
+						<p class="imgtext1">
+							Karan Aujla
+						</p>
+					</div>
+					<div class="img">
+						<img src="https://i.scdn.co/image/ab67616d00001e0283141000ee8ce3b893a0b425" class="imgi">
+						<span class="imgtext">
+							Finding Her  
+						</span>
+						<p class="imgtext1">
+							Kushagra,Bharath,Saaheal
+						</p>
+					</div>
+				</a>
+			</section>
+			
+			<a href="#" class="anker">
+				<span class="trending">
+					Popular radio
+				</span>
+				<span class="all2">
+					Show all
+				</span>
+			</a>
+			<section class="song">
+				<a href="#">
+					<div class="img">
+						<img src="https://pickasso.spotifycdn.com/image/ab67c0de0000deef/dt/v1/img/radio/artist/4YRxDV8wJFPHPTeXepOstw/en" class="imgi">
+						<p class="imgtext1">
+							With Sachin-Jigar,Atif Aslam,Sachet Tandon...
+						</p>
+					</div>
+					<div class="img">
+						<img src="https://pickasso.spotifycdn.com/image/ab67c0de0000deef/dt/v1/img/radio/artist/2FKWNmZWDBZR4dE5KX4plR/en" class="imgi">
+						<p class="imgtext1">
+							With Karan Aujla,Shubh,AP Dhillon and More
+						</p>
+					</div>
+					<div class="img">
+						<img src="https://pickasso.spotifycdn.com/image/ab67c0de0000deef/dt/v1/img/radio/artist/1mYsTxnqsietFxj1OgoGbG/en" class="imgi">
+						<p class="imgtext1">
+							With Anirudh Ravichander,Harris...
+						</p>
+					</div>
+					<div class="img">
+						<img src="https://pickasso.spotifycdn.com/image/ab67c0de0000deef/dt/v1/img/radio/artist/7uIbLdzzSEqnX0Pkrb56cR/en" class="imgi">
+						<p class="imgtext1">
+							With Badshah,Guru Randhawa,Harrdy...
+						</p>
+					</div>
+					<div class="img">
+						<img src="https://pickasso.spotifycdn.com/image/ab67c0de0000deef/dt/v1/img/radio/artist/0oOet2f43PA68X5RxKobEy/en" class="imgi">
+						<p class="imgtext1">
+							With A.R. Rehman,Atif Aslam,Sachin-Jigar an...
+						</p>
+					</div>
+				</a>
+			</section>
+			
+			<a href="#" class="anker">
+				<span class="trending">
+					India's Best
+				</span>
+				<span class="all3">
+					Show all
+				</span>
+			</a>
+			<section class="song">
+				<a href="#">
+					<div class="img">
+						<img src="https://i.scdn.co/image/ab67706f00000002e2881c83b28f451044b0b8f7" class="imgi">
+						<p class="imgtext1">
+							Finest collection of Malayalam Music from...
+						</p>
+					</div>
+					<div class="img">
+						<img src="https://i.scdn.co/image/ab67706f00000002baf87fa47b70215fb7adf099" class="imgi">
+						<p class="imgtext1">
+							Bollywood Central,jab baje toh seedha dil ke...
+						</p>
+					</div>
+					<div class="img">
+						<img src="https://i.scdn.co/image/ab67706f000000020e06350b46b1a9532e0d2d0b" class="imgi">
+						<p class="imgtext1">
+							Hottest tracks from your favourite l-Pop Icons...
+						</p>
+					</div>
+					<div class="img">
+						<img src="https://i.scdn.co/image/ab67706f00000002f8cd924661964780c860d460" class="imgi">
+						<p class="imgtext1">
+							India's Rap Scene.Cover-KR$NA 
+						</p>
+					</div>
+					<div class="img">
+						<img src="https://i.scdn.co/image/ab67706f00000002ed9af7974cb083220f850e72" class="imgi">
+						<p class="imgtext1">
+							Finest collection of Tamil Music from the past 10...
+						</p>
+					</div>
+				</a>
+			</section>
+			
+			<footer class="footer">
+				<hr class="hr hrcolor">
+				<div class="company">
+					<ul class="list">
+						<li>
+							<h4 class="bold">
+								Company
+							</h4>
+						</li>
+						<a href="#" class="anker">
+							<li class="listcolor">
+								About
+							</li>
+					
+							<li class="listcolor">
+								Jobs
+							</li>
+							<li class="listcolor">
+								For the Record
+							</li>
+						</a>
+					</ul>
+				</div>
+				<div class="company">
+					<ul class="list margin1">
+						<li>
+							<h4 class="bold">
+								Communities
+							</h4>
+						</li>
+						<a href="#" class="anker">
+							<li class="listcolor">
+								For Artists
+							</li>
+							<li class="listcolor">
+								Developers
+							</li>
+							<li class="listcolor">
+								Advertising
+							</li>
+							<li class="listcolor">
+								Investors
+							</li>
+							<li class="listcolor">
+								Vendors
+							</li>
+						</a>
+					</ul>
+				</div>
+				<div class="company">
+					<ul class="list margin1">
+						<li>
+							<h4 class="bold">
+								Useful links
+							</h4>
+						</li>
+						<a href="#" class="anker">
+							<li class="listcolor">
+								Support
+							</li>
+							<li class="listcolor">
+								Free Mobile App
+							</li>
+						</a>
+					</ul>
+				</div>
+				<div class="company">
+					<ul class="list margin1">
+						<li>
+							<h4 class="bold">
+								Spotify Plans
+							</h4>
+						</li>
+						<a href="#" class="anker">
+							<li class="listcolor">
+								Premium Individual
+							</li>
+							<li class="listcolor">
+								Premium Duo
+							</li>
+							<li class="listcolor">
+								Premium Family
+							</li>
+							<li class="listcolor">
+								Premium Student
+							</li>
+							<li class="listcolor">
+								Spotify Free 
+							</li>
+						</a>
+					</ul>
+				</div>
+				
+				<div class="icon">
+					<a href="#" class="anker">
+						<div class="logo3">
+							<i class="ri-instagram-line ins"></i>
+						</div>
+						<div class="logo3">
+							<i class="ri-twitter-fill ins"></i>
+						</div>
+						<div class="logo3">
+							<i class="ri-facebook-circle-fill ins"></i>
+						</div>
+					</a>
+				</div>
+				<div class="div5">
+					<hr class="hrcolor">
+					<span class="span3">
+						© 2025 Spotify AB
+					</span>
+				</div>
+			</footer>
+		</main>
+	</body>
+</html>
